@@ -1,6 +1,6 @@
 # Project Evolution — draft development plan
 
-**Priority 5 · Pre-development research, planning and draft required · December 25, 2026**
+**Priority 5 · Owner approved pre-development gate sequence · December 25, 2026**
 
 ## Vision
 
@@ -14,7 +14,9 @@ Baseline `80ac33df8bc7c9c814688b77aa9daada0fd5e7a0` contains only a planning con
 
 **Research, planning, and draft are distinct sequential phases; no implementation begins before each is documented and owner-reviewed.** The existing concept remains the vision, not a fixed engine choice or an approved build.
 
-### R — Research phase (OPEN)
+### R — Research phase (OPEN — owner approved to proceed)
+
+Owner approval recorded December 25, 2026. Research only; later phase gates remain locked. No research deliverable is implied complete.
 
 - Recover the original concept discussions and clarify the desired experience, audience, gameplay loop and cross-device ambition. Examine public official docs, gameplay descriptions and community feedback for survival, RPG, sandbox, social and educational game systems, including the named inspirations.
 - Compare feasible engine/toolchain options, platform and input constraints, physics/world simulation, accessibility, persistence, networking, moderation and licensing. Identify performance/hardware requirements and tradeoffs; distinguish aspirations from currently available capabilities. Do not copy protected code/assets or design unsafe real-world crafting instruction.
