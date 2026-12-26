@@ -1,6 +1,6 @@
 # Project Evolution — draft development plan
 
-**Priority 5 · Draft for owner review · December 25, 2026**
+**Priority 5 · Pre-development research, planning and draft required · December 25, 2026**
 
 ## Vision
 
@@ -10,7 +10,26 @@ A persistent survival/RPG/sandbox/social world combining discovery, player-built
 
 Baseline `80ac33df8bc7c9c814688b77aa9daada0fd5e7a0` contains only a planning concept. No engine, client, server, assets, multiplayer system or performance baseline is present. Work exclusively on `lfc-dot-evolution-dev`; preserve main.
 
-## Proposed ordered phases
+## Mandatory pre-development gates
+
+**Research, planning, and draft are distinct sequential phases; no implementation begins before each is documented and owner-reviewed.** The existing concept remains the vision, not a fixed engine choice or an approved build.
+
+### R — Research phase (OPEN)
+
+- Recover the original concept discussions and clarify the desired experience, audience, gameplay loop and cross-device ambition. Examine public official docs, gameplay descriptions and community feedback for survival, RPG, sandbox, social and educational game systems, including the named inspirations.
+- Compare feasible engine/toolchain options, platform and input constraints, physics/world simulation, accessibility, persistence, networking, moderation and licensing. Identify performance/hardware requirements and tradeoffs; distinguish aspirations from currently available capabilities. Do not copy protected code/assets or design unsafe real-world crafting instruction.
+- Research ways to represent fictional discovery, learning, knowledge transfer and generational persistence while preserving enjoyable play. Compare failures players dislike (grind, inaccessible mechanics, loss of progress, unfair progression) and strengths worth adapting.
+- Deliver: cited research dossier, engine/platform comparison, gameplay comparison, technical/creative risks, owner questions and recommended minimum pilot. Owner review unlocks planning only.
+
+### P — Planning phase (LOCKED pending R)
+
+Turn approved research into a versioned game design and project plan: genre balance, intended player loop, target platform and audience, scope of the first pilot, engine decision, map/physics constraints, knowledge rules, accessibility, moderation/privacy requirements, asset and build strategy, phase/slice order, acceptance measures and realistic non-goals. Record what is deferred; compare alternatives and present decision points to the owner. Owner approval unlocks draft only.
+
+### D — Draft phase (LOCKED pending P)
+
+Create the draft design specification before coding: original setting and design sketches, flow diagrams, player/onboarding/UI mockups, conceptual data and knowledge graphs, fictional resource/crafting examples, safe persistence and progression rules, test scenarios, performance measurement plan, rollback/recovery approach and implementation slice breakdown. Review the draft against the user experience and research evidence. Explicit owner draft approval is required before the first executable pilot or external service/toolchain commitment.
+
+## Candidate implementation sequence (LOCKED pending draft approval)
 
 1. **Design and feasibility.** Define the intended game loop, theme, target audience and age rating, procedural vs designed world, generational timescale, permanence of learned skills, player death/rebirth, teaching and consensual social mechanics, device capability matrix, accessibility and moderation needs. Compare engine options based on skill, hardware, licensing, physics, build/export pipeline and networking feasibility. Do not select a technology solely because it claims realistic physics.
 2. **Offline PC vertical slice v0.1.0.** Build one small original world, movement, terrain, fictional resource collection, inventory, a simple shelter/creation loop and save/load. Use safe fictionalized crafting and educational abstractions, not real hazardous manufacturing instructions. Set explicit frame rate and latency targets only after measuring the chosen prototype.
@@ -26,4 +45,4 @@ A player can enter one offline scene, explore, obtain safe fictional resources, 
 
 ## Decisions and non-goals
 
-Confirm engine, genre balance, scale of the pilot, knowledge transfer mechanics, target audience, hardware budget and what “real world physics” means in practical gameplay. Defer MMO-scale networking, full cross-device parity, massive asset production and commercial release until the small loop is fun and measurable. This plan is a draft, not authorization for toolchain purchases, GitHub Actions, deployment or production services.
+Confirm engine, genre balance, scale of the pilot, knowledge transfer mechanics, target audience, hardware budget and what “real world physics” means in practical gameplay. Defer MMO-scale networking, full cross-device parity, massive asset production and commercial release until the small loop is fun and measurable. This plan is a preliminary outline, not an approved draft specification; the three pre-development gates are required. It is not authorization for toolchain purchases, GitHub Actions, deployment or production services.
